@@ -8,3 +8,10 @@ vscode_settings_backup_*.json
 *.zip
 install_torch.bat
 practice_model.pt
+.vscode/
+rnnoise_demo
+rnnoise_demo.exe
+*.npz
+CLAUDE.md
+explore.ipynb
+vscode_config/

@@ -3,5 +3,4 @@ scipy
 soundfile
 matplotlib
 pystoi
-jupyter
-ipykernel
+torch
