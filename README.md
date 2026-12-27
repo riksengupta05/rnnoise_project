@@ -88,7 +88,8 @@ To compare against the official RNNoise, build `examples/rnnoise_demo` from [xip
 
 ## Authors
 
-Rik Sengupta and Rohan Priyan Vassoudevane. Thanks to AdityaChandra06 for running the training on his GPU and building the demo page. AI assistance (Claude) was used as a tutor and coding aid.
+Rik Sengupta and Rohan Priyan Vassoudevane. Thanks to AdityaChandra06 for running the training on his GPU and building the demo page.
+
 
 ## References
 
